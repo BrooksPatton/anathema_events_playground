@@ -1,0 +1,6 @@
+border [width: 50, height: 10]
+	vstack
+		hstack
+			text "Child component "
+			text state.mouse_position
+		@button (MouseUp->ChildMouseUp)

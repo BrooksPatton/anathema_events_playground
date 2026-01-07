@@ -1,0 +1,9 @@
+[package]
+name = "anathema_events"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anathema = "0.2.11"
+library-package = { git = "https://github.com/JustusFluegel/anathema-typed-event-demo.git", version = "0.1.2" }
+# library-package = { path = "../anathema-typed-event-demo/packages/library-package" }

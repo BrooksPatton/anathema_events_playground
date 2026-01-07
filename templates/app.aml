@@ -1,0 +1,9 @@
+vstack
+	text "hello world"
+	@child (MouseUp->ChildMouseUp)
+	if state.mouse_position_x > 0
+		hstack
+			text "x: "
+			text state.mouse_position_x
+			text " y: "
+			text state.mouse_position_y
